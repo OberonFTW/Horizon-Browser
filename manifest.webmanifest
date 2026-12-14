@@ -1,9 +1,9 @@
 {
-  "id": "./",
+  "id": "./index.html",
   "name": "Browse",
   "short_name": "Browse",
   "description": "A tabbed web browser with a proxy engine, bookmarks, a YouTube front end and AI chat.",
-  "start_url": "./?source=pwa",
+  "start_url": "./index.html?source=pwa",
   "scope": "./",
   "display": "standalone",
   "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
@@ -21,12 +21,12 @@
     {
       "name": "New tab",
       "short_name": "New tab",
-      "url": "./?newtab=1",
+      "url": "./index.html?newtab=1",
       "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
     }
   ],
   "share_target": {
-    "action": "./",
+    "action": "./index.html",
     "method": "GET",
     "params": { "title": "title", "text": "text", "url": "url" }
   }
